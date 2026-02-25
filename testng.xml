@@ -1,0 +1,8 @@
+
+<suite name="Cucumber TestNG Suite" verbose="1" parallel="false">
+  <test name="Run Cucumber Features">
+    <classes>
+      <class name="runners.TestNGCucumberRunner"/>
+    </classes>
+  </test>
+</suite>

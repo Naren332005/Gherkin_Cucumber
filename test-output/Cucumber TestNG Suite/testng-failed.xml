@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Cucumber TestNG Suite]">
+  <test thread-count="5" name="Run Cucumber Features(failed)">
+    <classes>
+      <class name="runners.TestNGCucumberRunner">
+        <methods>
+          <include name="setUpClass"/>
+          <include name="tearDownClass"/>
+          <include name="runScenario" invocation-numbers="0 1 2 3 4"/>
+        </methods>
+      </class> <!-- runners.TestNGCucumberRunner -->
+    </classes>
+  </test> <!-- Run Cucumber Features(failed) -->
+</suite> <!-- Failed suite [Cucumber TestNG Suite] -->
